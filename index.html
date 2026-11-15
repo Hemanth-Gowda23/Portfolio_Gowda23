@@ -624,43 +624,10 @@ h1{letter-spacing:-.04em;line-height:.9}
       <div class="wrow rv">
         <div class="wnum">2026</div>
         <div>
-          <h3>The Cold Room: a fresh food supply chain you can play <span class="badge g">Game</span></h3>
-          <p>Run a fresh food warehouse for three weeks. Throw a heatwave and a late truck at it and see which way of reordering keeps boxes going out. Then fix a messy pallet hire statement and see the tools the industry uses at each step. Roo gives a guided tour.</p>
-          <div class="tags"><span class="tag">Supply chain</span><span class="tag">Simulation</span><span class="tag">Reconciliation</span></div>
-          <div class="wbtns"><a class="wlink" href="cold-room.html">Play it</a><a class="wlink" href="https://github.com/Hemanth-Gowda23/Portfolio_Gowda23/blob/main/cold-room.html" target="_blank" rel="noopener">View code</a></div>
-        </div>
-        <div class="wviz"><svg data-viz="grid" viewBox="0 0 200 76"></svg></div>
-      </div>
-
-      <div class="wrow rv">
-        <div class="wnum">2026</div>
-        <div>
-          <h3>Hours Back ch 3: Not all Australians are in on AI <span class="badge g">Interactive</span></h3>
-          <p>Young people, graduates and desk workers use AI a lot. Older people, trade workers and people who left school early mostly do not. Guess the gap first, then see the real numbers.</p>
-          <div class="tags"><span class="tag">Data storytelling</span><span class="tag">Research</span><span class="tag">SVG charts</span></div>
-          <div class="wbtns"><a class="wlink" href="hours-back-ch3.html">Open the story</a></div>
-        </div>
-        <div class="wviz"><svg data-viz="bars" viewBox="0 0 200 76"></svg></div>
-      </div>
-
-      <div class="wrow rv">
-        <div class="wnum">2026</div>
-        <div>
-          <h3>Hours Back ch 2: Why Australia leads the world in AI <span class="badge g">Interactive</span></h3>
-          <p>Australians use one big AI assistant more per person than people in any other country. I read 10 public reports, checked every number, and built an interactive story on why.</p>
+          <h3>Hours Back: interactive stories from my newsletter <span class="badge g">Interactive</span></h3>
+          <p>Each edition of my LinkedIn newsletter comes with a small page you can play with. I check every number against its source and build the charts by hand.</p>
           <div class="tags"><span class="tag">Data storytelling</span><span class="tag">Fact checking</span><span class="tag">SVG charts</span></div>
-          <div class="wbtns"><a class="wlink" href="australia-ai.html">Open the story</a><a class="wlink" href="https://github.com/Hemanth-Gowda23/Portfolio_Gowda23/blob/main/australia-ai.html" target="_blank" rel="noopener">View code</a></div>
-          <details class="cs"><summary>See the case study</summary>
-            <div class="cs-body">
-              <div><a class="cs-shot" href="australia-ai.html"><img src="story-preview.webp" alt="Opening screen of the data story: Australians use one big AI assistant more per person than any other country, more than 6 times the expected rate" width="1200" height="700" loading="lazy"></a><div class="cs-cap">Tap to open the live story.</div></div>
-              <ul class="cs-steps">
-                <li><b>Question</b>Why does Australia use this AI tool more per person than any other country?</li>
-                <li><b>Data</b>10 public sources: the AI maker's own usage reports, its Australia report, and news coverage.</li>
-                <li><b>What I did</b>Checked every number against its original source. Found and fixed one wrong claim before publishing. Built all charts by hand in SVG, with a tappable state map.</li>
-                <li><b>What it shows</b>It is the kind of jobs we do, not income. WA has high incomes but uses it about a third less than expected.</li>
-              </ul>
-            </div>
-          </details>
+          <div class="wbtns"><a class="wlink" href="cold-room.html">The Cold Room game</a><a class="wlink" href="australia-ai.html">Why Australia leads in AI</a><a class="wlink" href="hours-back-ch3.html">Who is in on AI</a><a class="wlink" href="ai-ready-data.html">Spot the 4 traps</a></div>
         </div>
         <div class="wviz"><svg data-viz="bars" viewBox="0 0 200 76"></svg></div>
       </div>
@@ -1070,7 +1037,7 @@ new IntersectionObserver(function(es){es.forEach(function(e){bud.classList.toggl
 document.getElementById('rooclose').addEventListener('click',function(){off=true;bud.classList.remove('on');try{sessionStorage.setItem('roo-off','1');}catch(e){}});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!seen[e.target.id]&&lines[e.target.id]){seen[e.target.id]=1;var l=lines[e.target.id];say(l[0],l[1]);}});},{rootMargin:'-40% 0px -40% 0px'});
 Object.keys(lines).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});
-var tips=['New: <a href="https://smart-sprouts-doctor.lovable.app" target="_blank" rel="noopener">Smart Sprouts 2.0</a>. Is it the plant or the sensor?','Also: <a href="cold-room.html">The Cold Room</a>. Can your warehouse survive a heatwave?','Also new: <a href="hours-back-ch3.html">chapter 3, not all Australians are in on AI</a>.','I keep the data in my pouch.','Kangaroos cannot walk backwards. Neither does good data.','Want the CV? <a href="Hemanth_Rangaswamy_CV.pdf" target="_blank" rel="noopener">Here you go</a>.'],ti=0;
+var tips=['New: <a href="https://smart-sprouts-doctor.lovable.app" target="_blank" rel="noopener">Smart Sprouts 2.0</a>. Is it the plant or the sensor?','I keep the data in my pouch.','Kangaroos cannot walk backwards. Neither does good data.','Want the CV? <a href="Hemanth_Rangaswamy_CV.pdf" target="_blank" rel="noopener">Here you go</a>.'],ti=0;
 function tap(){say(tips[ti++%tips.length],'cheer',4500);}
 roo.addEventListener('click',tap);roo.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tap();}});
 bub.classList.add('hide');
